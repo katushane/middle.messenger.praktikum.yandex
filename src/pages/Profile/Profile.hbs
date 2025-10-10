@@ -6,11 +6,11 @@
 
         <div class="profile__name">Иван</div>
     </section>
-    {{~#if stage.changeData}}
+    {{#if state.changeData}}
         {{> ProfileChangeData }}
     {{else}}
-        {{~#if state = 'changePassword' }}
-            {{> ProfileChangePassord }}
+        {{#if state.changePassword}}
+            {{> ProfileChangePassword }}
         {{else}}
     <section class="profile__data">
         {{> Field label="Почта" value="pochta@yandex.ru" disabled=true }}
