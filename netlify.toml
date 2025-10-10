@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-git checkout -f sprint_1
-git checkout -b deploy
-git push -u origin deploy
-=======
 # Global settings applied to the whole site.
 #
 # “base” is the directory to change to before starting build. If you set base:
@@ -12,4 +7,3 @@ git push -u origin deploy
 
 [build]
   publish = "dist"
->>>>>>> main
