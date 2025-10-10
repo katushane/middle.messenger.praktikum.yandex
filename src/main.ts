@@ -13,6 +13,8 @@ const pages = {
     'profile': [Pages.ProfilePage],
     'profile-change-data': [Pages.ProfilePage, { state: 'changeData' }],
     'profile-change-password': [Pages.ProfilePage, { state: 'changePassword' }],
+    '404': [Pages.Page404],
+    '500': [Pages.Page500],
     'nav': [Pages.NavigatePage]
 }
 

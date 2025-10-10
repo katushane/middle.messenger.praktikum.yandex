@@ -10,4 +10,10 @@ export * as RegisterModules from './Register/modules';
 export { ProfilePage } from './Profile';
 export * as ProfileModules from './Profile/modules';
 
+// 404 page
+export { Page404 } from './404';
+
+// 500 page
+export { Page500 } from './500';
+
 export { NavigatePage } from './Navigate';
