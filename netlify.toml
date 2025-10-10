@@ -1,0 +1,3 @@
+git checkout -f sprint_1
+git checkout -b deploy
+git push -u origin deploy
