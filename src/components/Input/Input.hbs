@@ -1,0 +1,12 @@
+<div class="input {{#if disabled}}input_disabled{{/if}} {{#if invalid}}input_invalid{{/if}}">
+    <label>
+        {{~#if label}}
+            <div class="input__label"> {{ label }} </div>
+        {{/if}}
+        <input class="input__element" placeholder="{{ label }}" name="{{ name }}" type="{{ type }}" />
+    </label>
+    {{~#if invalidText}}
+        <div class="input__error">{{ invalidText }}</div>
+    {{/if}}
+
+</div>

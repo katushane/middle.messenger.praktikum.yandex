@@ -1,0 +1,30 @@
+<article class="profile">
+    <section class="profile__head">
+        <div>
+            {{> ProfilePhoto }}
+        </div>
+
+        <div class="profile__name">Иван</div>
+    </section>
+    {{~#if stage.changeData}}
+        {{> ProfileChangeData }}
+    {{else}}
+        {{~#if state = 'changePassword' }}
+            {{> ProfileChangePassord }}
+        {{else}}
+    <section class="profile__data">
+        {{> Field label="Почта" value="pochta@yandex.ru" disabled=true }}
+        {{> Field label="Логин" value="ivanivanov" disabled=true }}
+        {{> Field label="Имя" value="Иван" disabled=true }}
+        {{> Field label="Фамилия" value="Иванов" disabled=true }}
+        {{> Field label="Имя в чате" value="Иван" disabled=true }}
+        {{> Field label="Телефон" value="+7 (909) 967 30 30" disabled=true }}
+    </section>
+    <section class="profile__btns">
+        {{> Button label="Изменить данные" type="blue-link" }}
+        {{> Button label="Изменить пароль" type="blue-link" }}
+        {{> Button label="Выйти" type="red-link" }}
+    </section>
+        {{/if}}
+    {{/if}}
+</article>

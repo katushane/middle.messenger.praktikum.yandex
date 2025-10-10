@@ -1,0 +1,28 @@
+.button__blue-link {
+  background: none;
+  text-align: left;
+  color: #3369F3;
+  border-bottom: 1px solid  #EAEAEA;
+  border-radius: 0;
+  box-sizing: border-box;
+
+  padding: 10px 0;
+
+  &:hover, &:focus-visible, &:active {
+    border-radius: 8px;
+  }
+}
+
+.button__red-link {
+  background: none;
+  text-align: left;
+  color: #FF0000;
+  border-bottom: 1px solid  #EAEAEA;
+  border-radius: 0;
+
+  padding: 10px 0;
+
+  &:hover, &:focus-visible, &:active {
+    border-radius: 8px;
+  }
+}
