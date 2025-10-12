@@ -1,14 +1,16 @@
 .button__blue-link {
   background: none;
   text-align: left;
-  color: #3369F3;
-  border-bottom: 1px solid  #EAEAEA;
+  color: #3369f3;
+  border-bottom: 1px solid #eaeaea;
   border-radius: 0;
   box-sizing: border-box;
 
   padding: 10px 0;
 
-  &:hover, &:focus-visible, &:active {
+  &:hover,
+  &:focus-visible,
+  &:active {
     border-radius: 8px;
   }
 }
@@ -16,13 +18,15 @@
 .button__red-link {
   background: none;
   text-align: left;
-  color: #FF0000;
-  border-bottom: 1px solid  #EAEAEA;
+  color: #ff0000;
+  border-bottom: 1px solid #eaeaea;
   border-radius: 0;
 
   padding: 10px 0;
 
-  &:hover, &:focus-visible, &:active {
+  &:hover,
+  &:focus-visible,
+  &:active {
     border-radius: 8px;
   }
 }

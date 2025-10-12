@@ -19,7 +19,9 @@
   background-clip: padding-box;
   border: none;
   border-bottom: 1px solid #bdbdbd;
-  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  transition:
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
 
   &::placeholder {
     color: #212529;
@@ -52,14 +54,15 @@
 .input__error {
   visibility: hidden;
   text-align: left;
-  color: #FF2F2F;
+  color: #ff2f2f;
   font-size: 11px;
   margin-top: 6px;
 }
 
-.input_invalid, .input:invalid {
+.input_invalid,
+.input:invalid {
   .input__element {
-    border-color: #FF2F2F;
+    border-color: #ff2f2f;
   }
 
   .input__error {
