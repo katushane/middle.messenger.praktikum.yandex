@@ -1,11 +1,11 @@
 <div>
   <section class="profile__data">
-    {{> Field label="Почта" value="pochta@yandex.ru" }}
-    {{> Field label="Логин" value="ivanivanov" }}
-    {{> Field label="Имя" value="Иван" }}
-    {{> Field label="Фамилия" value="Иванов" }}
-    {{> Field label="Имя в чате" value="Иван" }}
-    {{> Field label="Телефон" value="+7 (909) 967 30 30" }}
+    {{> Field label="Почта" value="pochta@yandex.ru" name="email" }}
+    {{> Field label="Логин" value="ivanivanov" name="login" }}
+    {{> Field label="Имя" value="Иван" name="first_name" }}
+    {{> Field label="Фамилия" value="Иванов" name="second_name" }}
+    {{> Field label="Имя в чате" value="Иван" name="display_name" }}
+    {{> Field label="Телефон" value="+7 (909) 967 30 30" name="phone" }}
   </section>
   <section class="profile__btns">
     {{> Button label="Сохранить" }}

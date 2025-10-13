@@ -33,6 +33,7 @@ Object.entries({
   Handlebars.registerPartial(name, template);
 });
 
+// Helpers
 Handlebars.registerHelper('parseJSON', function (jsonString) {
   try {
     return JSON.parse(jsonString);
@@ -40,6 +41,10 @@ Handlebars.registerHelper('parseJSON', function (jsonString) {
     console.error('JSON parse error:', e);
     return [];
   }
+});
+
+Handlebars.registerHelper('default', function(value, defaultValue) {
+    return value || defaultValue;
 });
 
 function navigate(page: string) {

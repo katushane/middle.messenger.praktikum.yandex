@@ -1,4 +1,4 @@
 <div class="field">
   <div class="field__label">{{ label }}</div>
-  <input class="field__input" type="text" value="{{ value }}" {{#if disabled}}disabled{{/if}} />
+  <input class="field__input" type="{{default type 'text'}}" name="{{ name }}" value="{{ value }}" {{#if disabled}}disabled{{/if}} />
 </div>
