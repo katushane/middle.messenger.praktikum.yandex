@@ -1,0 +1,18 @@
+.field {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #1e1e1e;
+  width: 100%;
+  padding: 10px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.field__input {
+  border: none;
+
+  &:disabled {
+    color: #999999;
+    background: none;
+  }
+}

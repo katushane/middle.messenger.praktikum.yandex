@@ -1,0 +1,6 @@
+<form class="form">
+  {{#each inputs}}
+  {{> Input label=this.label placeholder=this.placeholder type=this.type name=this.name }}
+  {{/each}}
+  {{> Button type="submit" label=buttonLabel }}
+</form>

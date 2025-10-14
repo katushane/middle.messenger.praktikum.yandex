@@ -1,0 +1,9 @@
+{{> Form buttonLabel="Зарегистрироваться" inputs=(parseJSON '[
+    {"label": "Почта", "placeholder": "Введите логин", "name": "email", "type": "email"},
+    {"label": "Логин", "placeholder": "Введите логин", "name": "login"},
+    {"label": "Фамилия", "placeholder": "Введите логин", "name": "first_name"},
+    {"label": "Фамилия", "placeholder": "Введите логин", "name": "second_name"},
+    {"label": "Телефон", "placeholder": "Введите логин", "name": "surname", "type": "phone"},
+    {"label": "Пароль", "placeholder": "Введите пароль", "type": "password", "name": "password", "invalid": true},
+    {"label": "Пароль (еще раз)", "placeholder": "Введите пароль", "type": "password", "name": "double_password", "invalid": true, "invalidText": "Пароли не совпадают"}
+]') }}
