@@ -9,10 +9,16 @@
     "prebuild": "tsc --noEmit",
     "build": "tsc && vite build",
     "preview": "vite preview --port=3000",
+    "lint": "node_modules/.bin/eslint src --fix",
     "format": "prettier --write ."
   },
   "devDependencies": {
+    "@eslint/js": "^9.37.0",
     "@types/handlebars": "^4.0.40",
+    "@typescript-eslint/eslint-plugin": "^8.46.1",
+    "@typescript-eslint/parser": "^8.46.1",
+    "eslint": "^9.37.0",
+    "globals": "^16.4.0",
     "handlebars": "^4.7.8",
     "prettier": "^3.6.2",
     "sass": "^1.93.2",
