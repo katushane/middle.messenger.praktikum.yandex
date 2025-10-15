@@ -10,7 +10,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview --port=3000",
     "lint": "node_modules/.bin/eslint src --fix",
-    "format": "prettier --write ."
+    "lint:styles": "stylelint './src/**/*{.css,.scss}' --fix",
+    "lint:format": "prettier --write ."
   },
   "devDependencies": {
     "@eslint/js": "^9.37.0",
@@ -22,6 +23,9 @@
     "handlebars": "^4.7.8",
     "prettier": "^3.6.2",
     "sass": "^1.93.2",
+    "stylelint": "^16.25.0",
+    "stylelint-config-standard-scss": "^16.0.0",
+    "stylelint-scss": "^6.12.1",
     "typescript": "~5.9.3",
     "vite": "^7.1.7"
   }
